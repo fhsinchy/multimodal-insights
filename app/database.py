@@ -5,7 +5,7 @@ from pymongo import MongoClient
 
 from app.config import settings
 
-client = MongoClient(settings.MONGODB_URI, appname="devrel-tutorial-python-fastapi")
+client = MongoClient(settings.MONGODB_URI, appname="devrel-tutorial-multimodal-insights")
 db = client[settings.MONGODB_DB]
 assets_collection = db["assets"]
 
